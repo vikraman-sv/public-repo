@@ -1,5 +1,2 @@
-practice git check 3
-
-checking diff between commit and stage
-
-again check
+check 4:
+committing untracted files/new file without staging
