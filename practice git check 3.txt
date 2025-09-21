@@ -1,1 +1,3 @@
 practice git check 3
+
+checking diff between commit and stage
