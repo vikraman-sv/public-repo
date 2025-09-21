@@ -1,0 +1,6 @@
+check 4:
+committing untracted files/new file without staging
+
+stash - > saving current changes without commit
+
+git history
