@@ -1,0 +1,14 @@
+1. What is the Git Staging Area?
+
+The staging area (also called index) is a place where Git keeps track of what will go into the next commit.
+
+Think of it like a shopping cart:
+
+You change files → they are modified but not yet in staging.
+
+You run git add <file> → those changes go into the staging area.
+
+You run git commit → Git commits exactly what is staged.
+
+So the staging area allows you to choose which changes will be part of the next commit.
+
